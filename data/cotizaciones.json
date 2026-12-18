@@ -1,5 +1,11 @@
 [
   {
+    "fecha": "2026-12-18T04:46:29.261Z",
+    "bitcoin_usd": 44659,
+    "ethereum_usd": 1426.46,
+    "estado": "OK"
+  },
+  {
     "fecha": "2026-12-17T17:49:02.567Z",
     "bitcoin_usd": 46207,
     "ethereum_usd": 1492.29,
@@ -291,12 +297,6 @@
     "fecha": "2026-11-17T07:24:08.863Z",
     "bitcoin_usd": 64602,
     "ethereum_usd": 1828.31,
-    "estado": "OK"
-  },
-  {
-    "fecha": "2026-11-16T21:50:01.135Z",
-    "bitcoin_usd": 65262,
-    "ethereum_usd": 1826.9,
     "estado": "OK"
   }
 ]
